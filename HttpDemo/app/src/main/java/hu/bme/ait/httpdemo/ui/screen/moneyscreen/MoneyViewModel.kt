@@ -19,7 +19,6 @@ sealed interface MoneyUiState {
     object Error : MoneyUiState
 }
 
-
 @HiltViewModel
 class MoneyViewModel @Inject constructor(
     val moneyAPI: MoneyAPI
@@ -42,8 +41,5 @@ class MoneyViewModel @Inject constructor(
                 e.printStackTrace()
             }
         }
-
-
     }
-
 }

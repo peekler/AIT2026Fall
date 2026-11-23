@@ -1,0 +1,7 @@
+hu.bme.aut.genaidemo.app-pngs-0 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/build/generated/res/pngs/debug
+hu.bme.aut.genaidemo.app-updated_navigation_xml-1 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/build/generated/updated_navigation_xml/debug
+hu.bme.aut.genaidemo.app-packageDebugResources-2 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+hu.bme.aut.genaidemo.app-packageDebugResources-3 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+hu.bme.aut.genaidemo.app-debug-4 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/build/intermediates/merged_res/debug/mergeDebugResources
+hu.bme.aut.genaidemo.app-debug-5 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/src/debug/res
+hu.bme.aut.genaidemo.app-main-6 /Users/peterekler/Development/VC/MobWeb-Kotlin-new/EA-Kotlin/new_Compose/2026/07/GenAIDemoVoice/app/src/main/res

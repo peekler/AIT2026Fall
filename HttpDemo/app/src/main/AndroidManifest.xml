@@ -5,6 +5,9 @@
 
     <uses-permission android:name="android.permission.INTERNET"/>
 
+    <!-- because of pure http and not https connection,
+    android:usesCleartextTraffic="true" is needed -->
+
     <application
         android:name=".MainApplication"
         android:usesCleartextTraffic="true"

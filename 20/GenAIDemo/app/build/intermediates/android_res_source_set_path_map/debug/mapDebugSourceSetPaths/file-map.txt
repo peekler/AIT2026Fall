@@ -1,0 +1,8 @@
+hu.ait.genaidemo.app-pngs-0 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/generated/res/pngs/debug
+hu.ait.genaidemo.app-res-1 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/generated/res/processDebugGoogleServices
+hu.ait.genaidemo.app-updated_navigation_xml-2 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/generated/updated_navigation_xml/debug
+hu.ait.genaidemo.app-packageDebugResources-3 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+hu.ait.genaidemo.app-packageDebugResources-4 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+hu.ait.genaidemo.app-debug-5 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/build/intermediates/merged_res/debug/mergeDebugResources
+hu.ait.genaidemo.app-debug-6 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/debug/res
+hu.ait.genaidemo.app-main-7 /Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/res

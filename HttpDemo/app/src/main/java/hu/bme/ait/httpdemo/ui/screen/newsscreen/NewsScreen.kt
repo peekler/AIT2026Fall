@@ -10,6 +10,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -29,6 +30,10 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil.compose.AsyncImage
 import com.revenuecat.placeholder.PlaceholderDefaults
 import com.revenuecat.placeholder.placeholder
+import hu.bme.ait.httpdemo.data.NewsResult
+
+import androidx.compose.foundation.lazy.items
+import hu.bme.ait.httpdemo.data.Article
 
 @Composable
 fun NewsScreen(
@@ -39,31 +44,53 @@ fun NewsScreen(
         Text("News screen")
 
         Button(onClick = {
-            //
+            viewModel.getNews()
         }) {
             Text(text = "Refresh")
         }
 
-        ResultScreen()
-    }
-}
-
-@Composable
-fun ResultScreen() {
-    LazyColumn(
-        modifier = Modifier.fillMaxWidth()
-    ) {
-        items(5) {
-            NewsCard()
+        when (viewModel.newsUiState) {
+            is NewsUiState.Error -> Text("Error during network communication")
+            is NewsUiState.Init -> {}
+            is NewsUiState.Loading -> ResultScreenPlaceholder()
+            is NewsUiState.Success -> ResultScreen(
+                (viewModel.newsUiState as NewsUiState.Success).news
+            )
         }
     }
 }
 
+@Composable
+fun ResultScreen(
+    newsResult: NewsResult
+) {
+    LazyColumn(
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        items(newsResult.articles!!) {
+            NewsCard(it!!)
+        }
+    }
+}
 
+@Composable
+fun ResultScreenPlaceholder() {
+    LazyColumn(
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        items(5) {
+            NewsCard(
+                null,
+                isLoading = true
+            )
+        }
+    }
+}
 
 @Composable
 fun NewsCard (
-
+    article: Article? = null,
+    isLoading: Boolean = false
 ) {
     val uriHandler = LocalUriHandler.current
 
@@ -71,7 +98,7 @@ fun NewsCard (
         // We use withLink to handle the click and styling automatically
         withLink(
             LinkAnnotation.Url(
-                url = "https://cs.ait-budapest.com/",
+                url = article?.url ?: "",
                 styles = TextLinkStyles(
                     style = SpanStyle(
                         color = Color.Blue,
@@ -106,24 +133,39 @@ fun NewsCard (
             modifier = Modifier.padding(20.dp)
         ) {
             Text(
-                text = "Author",
-                fontWeight = FontWeight.Bold
+                text = article?.author ?: "Author",
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.placeholder(
+                    enabled = isLoading,
+                    shape = RoundedCornerShape(4.dp),
+                    highlight = PlaceholderDefaults.shimmer
+                )
             )
             Text(
-                text =  "Publish date",
-                fontSize = 12.sp
+                text =  article?.publishedAt ?: "Now",
+                fontSize = 12.sp,
+                modifier = Modifier.placeholder(
+                    enabled = isLoading,
+                    shape = RoundedCornerShape(4.dp),
+                    highlight = PlaceholderDefaults.shimmer
+                )
             )
             Text(
-                text = "Title"
+                text = article?.title ?: "Title",
+                modifier = Modifier.placeholder(
+                    enabled = isLoading,
+                    shape = RoundedCornerShape(4.dp),
+                    highlight = PlaceholderDefaults.shimmer
+                )
             )
-            //if (ARTICLE URL IS NOT NULL) {
+            if (article?.urlToImage != "") {
                 AsyncImage(
-                    model = "https://cs.ait-budapest.com/sites/ait/files/styles/testimonials_front/public/default_images/ait-news-default.jpg",
+                    model = article?.urlToImage,
                     modifier = Modifier
                         .size(200.dp, 100.dp),
                     contentDescription = "selected image"
                 )
-            //}
+            }
             Text(
                 text = annotatedString
             )
