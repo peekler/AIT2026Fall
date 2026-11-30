@@ -1,0 +1,342 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="hu.ait.genaidemo"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-feature
+11-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:5:5-83
+12        android:name="android.hardware.camera"
+12-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:5:19-57
+13        android:required="true" />
+13-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:5:58-81
+14
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:6:5-64
+15-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:6:22-62
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:7:5-66
+16-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:7:22-64
+17    <uses-permission android:name="com.google.android.apps.aicore.service.BIND_SERVICE" />
+17-->[com.google.mlkit:genai-prompt:1.0.0-beta5] /Users/peterekler/.gradle/caches/9.3.1/transforms/bdda0da797ed92f175d28acab4296680/transformed/genai-prompt-1.0.0-beta5/AndroidManifest.xml:9:5-91
+17-->[com.google.mlkit:genai-prompt:1.0.0-beta5] /Users/peterekler/.gradle/caches/9.3.1/transforms/bdda0da797ed92f175d28acab4296680/transformed/genai-prompt-1.0.0-beta5/AndroidManifest.xml:9:22-88
+18
+19    <queries>
+19-->[com.google.mlkit:genai-prompt:1.0.0-beta5] /Users/peterekler/.gradle/caches/9.3.1/transforms/bdda0da797ed92f175d28acab4296680/transformed/genai-prompt-1.0.0-beta5/AndroidManifest.xml:11:5-13:15
+20        <package android:name="com.google.android.aicore" />
+20-->[com.google.mlkit:genai-prompt:1.0.0-beta5] /Users/peterekler/.gradle/caches/9.3.1/transforms/bdda0da797ed92f175d28acab4296680/transformed/genai-prompt-1.0.0-beta5/AndroidManifest.xml:12:9-61
+20-->[com.google.mlkit:genai-prompt:1.0.0-beta5] /Users/peterekler/.gradle/caches/9.3.1/transforms/bdda0da797ed92f175d28acab4296680/transformed/genai-prompt-1.0.0-beta5/AndroidManifest.xml:12:18-58
+21    </queries> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+22    <!-- <uses-sdk android:minSdkVersion="23"/> -->
+23    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+23-->[com.google.firebase:firebase-ai:18.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/3b6c82da17d1119a797acb2bea4d9aa5/transformed/firebase-ai-18.2.0/AndroidManifest.xml:22:5-79
+23-->[com.google.firebase:firebase-ai:18.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/3b6c82da17d1119a797acb2bea4d9aa5/transformed/firebase-ai-18.2.0/AndroidManifest.xml:22:22-76
+24
+25    <permission
+25-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+26        android:name="hu.ait.genaidemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="hu.ait.genaidemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:8:5-39:19
+32        android:allowBackup="true"
+32-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:9:9-35
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f265751bdaa8997fe5ffabc8dd5dd48d/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+34        android:dataExtractionRules="@xml/data_extraction_rules"
+34-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:10:9-65
+35        android:debuggable="true"
+36        android:extractNativeLibs="false"
+36-->INJECTED
+37        android:fullBackupContent="@xml/backup_rules"
+37-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:11:9-54
+38        android:icon="@mipmap/ic_launcher"
+38-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:12:9-43
+39        android:label="@string/app_name"
+39-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:13:9-41
+40        android:roundIcon="@mipmap/ic_launcher_round"
+40-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:14:9-54
+41        android:supportsRtl="true"
+41-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:15:9-35
+42        android:testOnly="true"
+43        android:theme="@style/Theme.GenAIDemo" >
+43-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:16:9-47
+44        <activity
+44-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:18:9-28:20
+45            android:name="hu.ait.genaidemo.MainActivity"
+45-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:19:13-41
+46            android:exported="true"
+46-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:20:13-36
+47            android:label="@string/app_name"
+47-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:21:13-45
+48            android:theme="@style/Theme.GenAIDemo" >
+48-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:22:13-51
+49            <intent-filter>
+49-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:23:13-27:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:24:17-69
+50-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:24:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:26:17-77
+52-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:26:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <provider
+56-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:30:9-38:20
+57            android:name="hu.ait.genaidemo.ComposeFileProvider"
+57-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:31:13-48
+58            android:authorities="hu.ait.genaidemo.fileprovider"
+58-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:32:13-64
+59            android:exported="false"
+59-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:34:13-37
+60            android:grantUriPermissions="true" >
+60-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:33:13-47
+61            <meta-data
+61-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:35:13-37:53
+62                android:name="android.support.FILE_PROVIDER_PATHS"
+62-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:36:17-67
+63                android:resource="@xml/filepaths" />
+63-->/Users/peterekler/Development/VC/AIT2026Fall/20/GenAIDemo/app/src/main/AndroidManifest.xml:37:17-50
+64        </provider>
+65        <provider
+65-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+66            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+66-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+67            android:authorities="hu.ait.genaidemo.mlkitinitprovider"
+67-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+68            android:exported="false"
+68-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+69            android:initOrder="99" />
+69-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+70
+71        <service
+71-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+72            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+72-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:16:13-91
+73            android:directBootAware="true"
+73-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+74            android:exported="false" >
+74-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:18:13-37
+75            <meta-data
+75-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+76                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+76-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+77                android:value="com.google.firebase.components.ComponentRegistrar" />
+77-->[com.google.mlkit:common:18.11.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/05937fa540511d8dbbf411f04cf660c6/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+78        </service>
+79        <service
+79-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:22:9-28:19
+80            android:name="com.google.firebase.components.ComponentDiscoveryService"
+80-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:23:13-84
+81            android:directBootAware="true"
+81-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:32:13-43
+82            android:exported="false" >
+82-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:24:13-37
+83            <meta-data
+83-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:25:13-27:85
+84                android:name="com.google.firebase.components:com.google.firebase.appcheck.debug.FirebaseAppCheckDebugRegistrar"
+84-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:26:17-128
+85                android:value="com.google.firebase.components.ComponentRegistrar" />
+85-->[com.google.firebase:firebase-appcheck-debug:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2feacc4125ee73e521bb653762b13543/transformed/firebase-appcheck-debug-20.1.0/AndroidManifest.xml:27:17-82
+86            <meta-data
+86-->[com.google.firebase:firebase-ai:18.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/3b6c82da17d1119a797acb2bea4d9aa5/transformed/firebase-ai-18.2.0/AndroidManifest.xml:31:13-33:85
+87                android:name="com.google.firebase.components:com.google.firebase.ai.FirebaseAIRegistrar"
+87-->[com.google.firebase:firebase-ai:18.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/3b6c82da17d1119a797acb2bea4d9aa5/transformed/firebase-ai-18.2.0/AndroidManifest.xml:32:17-105
+88                android:value="com.google.firebase.components.ComponentRegistrar" />
+88-->[com.google.firebase:firebase-ai:18.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/3b6c82da17d1119a797acb2bea4d9aa5/transformed/firebase-ai-18.2.0/AndroidManifest.xml:33:17-82
+89            <meta-data
+89-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:25:13-27:85
+90                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+90-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:26:17-120
+91                android:value="com.google.firebase.components.ComponentRegistrar" />
+91-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:27:17-82
+92            <meta-data
+92-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:28:13-30:85
+93                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+93-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:29:17-117
+94                android:value="com.google.firebase.components.ComponentRegistrar" />
+94-->[com.google.firebase:firebase-appcheck:20.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bf7fc6a63b03e37aac43eb46a9d38f2c/transformed/firebase-appcheck-20.1.0/AndroidManifest.xml:30:17-82
+95            <meta-data
+95-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:35:13-37:85
+96                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+96-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:36:17-109
+97                android:value="com.google.firebase.components.ComponentRegistrar" />
+97-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:37:17-82
+98        </service>
+99
+100        <activity
+100-->[com.google.android.gms:play-services-base:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/7543c6f4890ef6dc76ae5afcd84ccafe/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+101            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+101-->[com.google.android.gms:play-services-base:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/7543c6f4890ef6dc76ae5afcd84ccafe/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+102            android:exported="false"
+102-->[com.google.android.gms:play-services-base:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/7543c6f4890ef6dc76ae5afcd84ccafe/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+103            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+103-->[com.google.android.gms:play-services-base:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/7543c6f4890ef6dc76ae5afcd84ccafe/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+104
+105        <provider
+105-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:23:9-28:39
+106            android:name="com.google.firebase.provider.FirebaseInitProvider"
+106-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:24:13-77
+107            android:authorities="hu.ait.genaidemo.firebaseinitprovider"
+107-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:25:13-72
+108            android:directBootAware="true"
+108-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:26:13-43
+109            android:exported="false"
+109-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:27:13-37
+110            android:initOrder="100" />
+110-->[com.google.firebase:firebase-common:23.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0f70cdb1cd3b24af5385ced076dcb956/transformed/firebase-common-23.0.0/AndroidManifest.xml:28:13-36
+111
+112        <uses-library
+112-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:23:9-25:40
+113            android:name="com.android.extensions.appfunctions"
+113-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:24:13-63
+114            android:required="false" />
+114-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:25:13-37
+115
+116        <property
+116-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:27:9-29:56
+117            android:name="android.app.appfunctions.schema"
+117-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:28:13-59
+118            android:value="app_functions_schema.xsd" />
+118-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:29:13-53
+119
+120        <receiver
+120-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:31:9-33:40
+121            android:name="androidx.appfunctions.internal.AppFunctionCallerVerificationReceiver"
+121-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:32:13-96
+122            android:exported="false" />
+122-->[androidx.appfunctions:appfunctions:1.0.0-rc01] /Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/AndroidManifest.xml:33:13-37
+123
+124        <activity
+124-->[androidx.compose.ui:ui-test-manifest:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ea89a73f2534d70f3cb80a2824e7af66/transformed/ui-test-manifest-1.7.0/AndroidManifest.xml:23:9-25:39
+125            android:name="androidx.activity.ComponentActivity"
+125-->[androidx.compose.ui:ui-test-manifest:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ea89a73f2534d70f3cb80a2824e7af66/transformed/ui-test-manifest-1.7.0/AndroidManifest.xml:24:13-63
+126            android:exported="true" />
+126-->[androidx.compose.ui:ui-test-manifest:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ea89a73f2534d70f3cb80a2824e7af66/transformed/ui-test-manifest-1.7.0/AndroidManifest.xml:25:13-36
+127        <activity
+127-->[androidx.compose.ui:ui-tooling-android:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bda8c4af1629f4a196398a07a93a7dbf/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+128            android:name="androidx.compose.ui.tooling.PreviewActivity"
+128-->[androidx.compose.ui:ui-tooling-android:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bda8c4af1629f4a196398a07a93a7dbf/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+129            android:exported="true" />
+129-->[androidx.compose.ui:ui-tooling-android:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bda8c4af1629f4a196398a07a93a7dbf/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+130
+131        <provider
+131-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+132            android:name="androidx.startup.InitializationProvider"
+132-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+133            android:authorities="hu.ait.genaidemo.androidx-startup"
+133-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+134            android:exported="false" >
+134-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+135            <meta-data
+135-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+136                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+136-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+137                android:value="androidx.startup" />
+137-->[androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/679665febf4157bc756fa7b45c6a947a/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+138            <meta-data
+138-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c381710b2dec3594b707c4f8f78b05a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+139                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+139-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c381710b2dec3594b707c4f8f78b05a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+140                android:value="androidx.startup" />
+140-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c381710b2dec3594b707c4f8f78b05a/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+141            <meta-data
+141-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+142                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+142-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+143                android:value="androidx.startup" />
+143-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+144        </provider>
+145
+146        <receiver
+146-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+147            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+147-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+148            android:directBootAware="false"
+148-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+149            android:enabled="true"
+149-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+150            android:exported="true"
+150-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+151            android:permission="android.permission.DUMP" >
+151-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+152            <intent-filter>
+152-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+153                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+153-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+153-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+154            </intent-filter>
+155            <intent-filter>
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+156                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+156-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+156-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+157            </intent-filter>
+158            <intent-filter>
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+159                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+160            </intent-filter>
+161            <intent-filter>
+161-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+162                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/c4bd5b42e473953168df6ffa8e5b1a50/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+163            </intent-filter>
+164        </receiver>
+165
+166        <meta-data
+166-->[com.google.android.gms:play-services-basement:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f4ef617008d382d52e40fd2819b93e57/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+167            android:name="com.google.android.gms.version"
+167-->[com.google.android.gms:play-services-basement:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f4ef617008d382d52e40fd2819b93e57/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+168            android:value="@integer/google_play_services_version" />
+168-->[com.google.android.gms:play-services-basement:18.9.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f4ef617008d382d52e40fd2819b93e57/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+169
+170        <service
+170-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+171            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+171-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+172            android:exported="false" >
+172-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+173            <meta-data
+173-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+174                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+174-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+175                android:value="cct" />
+175-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7c0b40b8632b1caa2f80c13a734261d9/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+176        </service>
+177        <service
+177-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+178            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+178-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+179            android:exported="false"
+179-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+180            android:permission="android.permission.BIND_JOB_SERVICE" >
+180-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+181        </service>
+182
+183        <receiver
+183-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+184            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+184-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
+185            android:exported="false" />
+185-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/peterekler/.gradle/caches/9.3.1/transforms/93e4b45a7316d6f7950fdd8bf6b24e7b/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+186    </application>
+187
+188</manifest>

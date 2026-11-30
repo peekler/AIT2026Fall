@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "hu.ait.genaidemo.app-mergeDebugResources-65:/values-v36/values-v36.xml",
+            "map": [
+                {
+                    "source": "/Users/peterekler/.gradle/caches/9.3.1/transforms/cddbfe3a694fb8648c933ce0e153ab0f/transformed/appfunctions-1.0.0-rc01/res/values-v36/values-v36.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,119",
+                        "endColumns": "63,61",
+                        "endOffsets": "114,176"
+                    }
+                }
+            ]
+        }
+    ]
+}
