@@ -38,7 +38,7 @@ class GenAIViewModel(private var context: Context) : ViewModel(), TextToSpeech.O
 
     private val generativeModel = GenerativeModel(
         modelName = "gemini-3.1-flash-lite-preview",
-        apiKey = "AQ.Ab8RN6I3i8-rjOIA3FxibbS1X05R_gSESi-8CUW-mcQX0gcE8w",
+        apiKey = "YOURKEYHERE",
     )
 
     private val _textGenerationResult = MutableStateFlow<String?>(null)
