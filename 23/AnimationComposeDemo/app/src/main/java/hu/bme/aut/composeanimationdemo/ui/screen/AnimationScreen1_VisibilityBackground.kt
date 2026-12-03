@@ -54,6 +54,9 @@ fun AnimationScreen1() {
     Column(
         modifier = Modifier.fillMaxSize()
     ) {
+        Text(
+            text = "$animatedAlpha"
+        )
         Switch(
             modifier = Modifier.semantics { contentDescription = "Visibility" },
             checked = isVisible,
@@ -89,9 +92,6 @@ fun AnimationScreen1() {
                 modifier = Modifier.background(Color.Red)
             )
 
-            Button(onClick = { /*TODO*/ }) {
-                Text(text = "Button")
-            }
         }
     }
 }

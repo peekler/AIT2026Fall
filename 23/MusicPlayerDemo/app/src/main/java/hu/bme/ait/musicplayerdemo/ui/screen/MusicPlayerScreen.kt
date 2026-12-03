@@ -18,6 +18,8 @@ fun MusicPlayerScreen(
     mediaPlayerViewModel: MusicPlayerViewModel =
         viewModel(factory = MusicPlayerViewModel.factory)
 ) {
+
+
     val context = LocalContext.current
 
     val uriNotif = RingtoneManager.getDefaultUri(
@@ -30,8 +32,8 @@ fun MusicPlayerScreen(
     Column() {
         Button(
             onClick = {
-                //notiftone.play()
-                mediaPlayerViewModel.startPlayer()
+                notiftone.play()
+                //mediaPlayerViewModel.startPlayer()
             },
             enabled = mediaPlayerViewModel.mediaPlayerPrepared.value
         ) {

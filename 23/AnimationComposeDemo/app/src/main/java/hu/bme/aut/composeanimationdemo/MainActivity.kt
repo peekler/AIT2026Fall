@@ -28,11 +28,11 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    AnimationScreen1() // visibility, background color
+                    //AnimationScreen1() // visibility, background color
                     //MovieHead(name = "Forrest Gump", year = "1994", imageId = R.drawable.movie) // expand: size change
                     //AnimationScreen2() // size change, x-y offset
                     //AnimationScreen3() // padding and elevation animations
-                    //AnimationScreen4() // text scale and color
+                    AnimationScreen4() // text scale and color
                     //AnimationScreen5() // Animated content
                 }
             }

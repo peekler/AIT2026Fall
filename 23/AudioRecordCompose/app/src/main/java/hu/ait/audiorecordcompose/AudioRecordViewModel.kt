@@ -47,7 +47,8 @@ class AudioRecordViewModel(private var context: Context) : ViewModel() {
                 MediaRecorder.OutputFormat.THREE_GPP
             )
 
-            myRecorder?.setOutputFile(context.openFileOutput("audiorecordtest.3gp", Context.MODE_PRIVATE).fd)
+            myRecorder?.setOutputFile(context.openFileOutput(
+                "audiorecordtest.3gp", Context.MODE_PRIVATE).fd)
 
             myRecorder?.setAudioEncoder(
                 MediaRecorder.AudioEncoder.AMR_NB

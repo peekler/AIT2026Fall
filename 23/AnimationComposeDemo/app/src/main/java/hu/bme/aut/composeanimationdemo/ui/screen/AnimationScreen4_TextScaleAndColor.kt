@@ -32,7 +32,8 @@ fun AnimationScreen4() {
     val scale by infiniteTransition.animateFloat(
         initialValue = 1f,
         targetValue = 4f,
-        animationSpec = infiniteRepeatable(tween(1000),
+        animationSpec = infiniteRepeatable(
+            tween(1000),
             RepeatMode.Reverse),
         label = "scale"
     )
