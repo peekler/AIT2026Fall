@@ -32,8 +32,8 @@ class MainActivity : ComponentActivity() {
                     //MovieHead(name = "Forrest Gump", year = "1994", imageId = R.drawable.movie) // expand: size change
                     //AnimationScreen2() // size change, x-y offset
                     //AnimationScreen3() // padding and elevation animations
-                    AnimationScreen4() // text scale and color
-                    //AnimationScreen5() // Animated content
+                    //AnimationScreen4() // text scale and color
+                    AnimationScreen5() // Animated content
                 }
             }
         }
