@@ -52,7 +52,8 @@ class MainActivity : ComponentActivity() {
 fun CameraScreen() {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Bottom
+        verticalArrangement = Arrangement.Bottom,
+        modifier = Modifier.padding(top = 25.dp)
     ) {
         Spacer(modifier = Modifier.height(10.dp))
 
