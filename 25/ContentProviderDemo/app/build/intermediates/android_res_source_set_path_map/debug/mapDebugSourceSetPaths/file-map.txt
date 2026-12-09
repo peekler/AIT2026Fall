@@ -1,0 +1,7 @@
+hu.ait.composecontentproviderusage.app-pngs-0 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/build/generated/res/pngs/debug
+hu.ait.composecontentproviderusage.app-updated_navigation_xml-1 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/build/generated/updated_navigation_xml/debug
+hu.ait.composecontentproviderusage.app-packageDebugResources-2 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+hu.ait.composecontentproviderusage.app-packageDebugResources-3 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+hu.ait.composecontentproviderusage.app-debug-4 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/build/intermediates/merged_res/debug/mergeDebugResources
+hu.ait.composecontentproviderusage.app-debug-5 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/src/debug/res
+hu.ait.composecontentproviderusage.app-main-6 /Users/peterekler/Development/VC/AIT2026Fall/25/ContentProviderDemo/app/src/main/res

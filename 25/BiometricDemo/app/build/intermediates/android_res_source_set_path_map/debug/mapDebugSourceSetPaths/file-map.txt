@@ -1,0 +1,7 @@
+hu.ait.biometricdemo.app-pngs-0 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/build/generated/res/pngs/debug
+hu.ait.biometricdemo.app-updated_navigation_xml-1 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/build/generated/updated_navigation_xml/debug
+hu.ait.biometricdemo.app-packageDebugResources-2 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+hu.ait.biometricdemo.app-packageDebugResources-3 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+hu.ait.biometricdemo.app-debug-4 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/build/intermediates/merged_res/debug/mergeDebugResources
+hu.ait.biometricdemo.app-debug-5 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/debug/res
+hu.ait.biometricdemo.app-main-6 /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/res

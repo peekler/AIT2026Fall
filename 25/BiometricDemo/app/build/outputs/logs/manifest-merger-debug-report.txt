@@ -1,0 +1,311 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:2:1-30:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/261140d32fc545ca7a1c6246567f2fd5/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0d398f0b4bc35f560f617bbc543a54af/transformed/constraintlayout-2.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f2e4e5ac7161e49823755b17995e3c9d/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8091e535fbe90e16fb010b3678748628/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/db6b5ad8c9c7d989a6158b10dad2b362/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/peterekler/.gradle/caches/9.3.1/transforms/ef051766c00f2d8675c068c10a26302a/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7086bd54f2211bb50038286ba297d8fd/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2d2506e600577a877cdd00db5e113f8a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/84b0171b72416c8343302a3396bb9a47/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/655b6ecc8c3840d4ddd0b010246607b4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/25617c6c02a4c698ab8cfa198a142887/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8c699fdcd0820c3603c314d0a8931fef/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9c0ad4d6e86e603abc193f099d028c2b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/e5e516ebc8f8bd67802bf4f0c5241758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9229956b80cecd4523f9ba368fbcd53e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8d6dc47ccb8b3b62b5d108a5dad230ce/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/92f9bd9547130524a534ea1c923e0729/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/83d955eab1a2d5d5244551ca414bfa3f/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/af9bf8bc651769bfc7888bd5cf64dc08/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/4f63aefa3ca3e7fc23c9537c13069ca7/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/b4a7c70415c72a9373e9cfd42e947c26/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/fad8795566a3e44cda9d15b7a814534d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/5fe7510d17057a28f4d556de7d6d051d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/9f7e9f365a585ff3a577cfb02a243115/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/c5563b4523c332c55de43eb0e0727438/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/025e820289e62d3381c29718c5e1e568/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/d93c7afd6d7ab7351c28fb48f6c8f318/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/198239b8ce02154396df38abe3a01bc8/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/73f7adc9027079592cf4847bfb553079/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ac96ad3261eca75b92fac697382f9575/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/d8718040d183ccc07ea4a78b6b798864/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8340f5a96c05d5f6ce77576a42b54fe0/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bd17fd5b63f75aa459e0eea03d76fb88/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/21a26037c42d38f18d5cef7691b977db/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/1f57f01c03e893730758a30253f681f0/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/3e39f216e91d5b411b3cda9644c6a6f8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:5:5-28:19
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:5:5-28:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/261140d32fc545ca7a1c6246567f2fd5/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/261140d32fc545ca7a1c6246567f2fd5/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0d398f0b4bc35f560f617bbc543a54af/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0d398f0b4bc35f560f617bbc543a54af/transformed/constraintlayout-2.2.0/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/d8718040d183ccc07ea4a78b6b798864/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/d8718040d183ccc07ea4a78b6b798864/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:11:9-54
+	tools:targetApi
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:14:9-29
+	android:icon
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:13:9-51
+	android:dataExtractionRules
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:7:9-65
+activity#hu.ait.biometricdemo.MainActivity
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:15:9-27:20
+	android:exported
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:17:13-36
+	android:name
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:16:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:18:13-22:29
+action#android.intent.action.MAIN
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:19:17-69
+	android:name
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:19:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:21:27-74
+meta-data#android.app.lib_name
+ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:24:13-26:36
+	android:value
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:26:17-33
+	android:name
+		ADDED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml:25:17-52
+uses-sdk
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/261140d32fc545ca7a1c6246567f2fd5/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/261140d32fc545ca7a1c6246567f2fd5/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0d398f0b4bc35f560f617bbc543a54af/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/0d398f0b4bc35f560f617bbc543a54af/transformed/constraintlayout-2.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f2e4e5ac7161e49823755b17995e3c9d/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/f2e4e5ac7161e49823755b17995e3c9d/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8091e535fbe90e16fb010b3678748628/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8091e535fbe90e16fb010b3678748628/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/db6b5ad8c9c7d989a6158b10dad2b362/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/db6b5ad8c9c7d989a6158b10dad2b362/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/peterekler/.gradle/caches/9.3.1/transforms/ef051766c00f2d8675c068c10a26302a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/peterekler/.gradle/caches/9.3.1/transforms/ef051766c00f2d8675c068c10a26302a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7086bd54f2211bb50038286ba297d8fd/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/peterekler/.gradle/caches/9.3.1/transforms/7086bd54f2211bb50038286ba297d8fd/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2d2506e600577a877cdd00db5e113f8a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/2d2506e600577a877cdd00db5e113f8a/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/84b0171b72416c8343302a3396bb9a47/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/84b0171b72416c8343302a3396bb9a47/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/655b6ecc8c3840d4ddd0b010246607b4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/655b6ecc8c3840d4ddd0b010246607b4/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/25617c6c02a4c698ab8cfa198a142887/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/25617c6c02a4c698ab8cfa198a142887/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8c699fdcd0820c3603c314d0a8931fef/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8c699fdcd0820c3603c314d0a8931fef/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9c0ad4d6e86e603abc193f099d028c2b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9c0ad4d6e86e603abc193f099d028c2b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/e5e516ebc8f8bd67802bf4f0c5241758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/e5e516ebc8f8bd67802bf4f0c5241758/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9229956b80cecd4523f9ba368fbcd53e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/9229956b80cecd4523f9ba368fbcd53e/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8d6dc47ccb8b3b62b5d108a5dad230ce/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8d6dc47ccb8b3b62b5d108a5dad230ce/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/92f9bd9547130524a534ea1c923e0729/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/92f9bd9547130524a534ea1c923e0729/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/83d955eab1a2d5d5244551ca414bfa3f/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/83d955eab1a2d5d5244551ca414bfa3f/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/af9bf8bc651769bfc7888bd5cf64dc08/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/af9bf8bc651769bfc7888bd5cf64dc08/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/4f63aefa3ca3e7fc23c9537c13069ca7/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/4f63aefa3ca3e7fc23c9537c13069ca7/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/b4a7c70415c72a9373e9cfd42e947c26/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/b4a7c70415c72a9373e9cfd42e947c26/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/fad8795566a3e44cda9d15b7a814534d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/fad8795566a3e44cda9d15b7a814534d/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/5fe7510d17057a28f4d556de7d6d051d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/5fe7510d17057a28f4d556de7d6d051d/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/9f7e9f365a585ff3a577cfb02a243115/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/9f7e9f365a585ff3a577cfb02a243115/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/c5563b4523c332c55de43eb0e0727438/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/c5563b4523c332c55de43eb0e0727438/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/025e820289e62d3381c29718c5e1e568/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/025e820289e62d3381c29718c5e1e568/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/d93c7afd6d7ab7351c28fb48f6c8f318/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/d93c7afd6d7ab7351c28fb48f6c8f318/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/198239b8ce02154396df38abe3a01bc8/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/198239b8ce02154396df38abe3a01bc8/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/73f7adc9027079592cf4847bfb553079/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/73f7adc9027079592cf4847bfb553079/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ac96ad3261eca75b92fac697382f9575/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/ac96ad3261eca75b92fac697382f9575/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/d8718040d183ccc07ea4a78b6b798864/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/d8718040d183ccc07ea4a78b6b798864/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8340f5a96c05d5f6ce77576a42b54fe0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/8340f5a96c05d5f6ce77576a42b54fe0/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bd17fd5b63f75aa459e0eea03d76fb88/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/bd17fd5b63f75aa459e0eea03d76fb88/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/21a26037c42d38f18d5cef7691b977db/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/21a26037c42d38f18d5cef7691b977db/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/1f57f01c03e893730758a30253f681f0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/1f57f01c03e893730758a30253f681f0/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/3e39f216e91d5b411b3cda9644c6a6f8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/3e39f216e91d5b411b3cda9644c6a6f8/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/peterekler/Development/VC/AIT2026Fall/25/BiometricDemo/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:22:5-72
+	android:name
+		ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:22:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:25:5-74
+	android:name
+		ADDED from [androidx.biometric:biometric:1.2.0-alpha05] /Users/peterekler/.gradle/caches/9.3.1/transforms/450338d4484535feefa1ee01d0d34eaf/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:25:22-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/peterekler/.gradle/caches/9.3.1/transforms/8cff99e68f40a6c545e9f1cf46093e67/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/4c34d05659f6b88be611c867a6e7f041/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#hu.ait.biometricdemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#hu.ait.biometricdemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/cf2aed19ae32af58c81aa2a01f973444/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/peterekler/.gradle/caches/9.3.1/transforms/db973bfd0d76e472c9729b1fb5a38002/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/peterekler/.gradle/caches/9.3.1/transforms/761820ce7ecef373c79ca69ee43df3e3/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
